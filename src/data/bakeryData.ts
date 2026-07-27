@@ -349,7 +349,7 @@ export const FEATURED_CAKES: FeaturedCake[] = [
     name: 'Dulce De Leche Gold',
     description: 'Silky slow-cooked Latin caramel cream cake with golden praline pearls.',
     startingPrice: 480,
-    image: '/images/dule de .jpg',
+    image: '/images/dule de.jpg',
     ribbonText: 'Caramel Perfection',
     rating: 4.9,
   },
@@ -587,7 +587,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     id: 'gal-3',
     title: 'Decade of Love Pink Anniversary Cake',
     category: 'wedding',
-    image: '/images/red-velevt.jpg',
+    image: '/images/red velevt.jpg',
     likes: 215,
   },
   {
