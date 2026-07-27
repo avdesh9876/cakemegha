@@ -32,7 +32,7 @@ export const About: React.FC = () => {
               
               <div className="relative rounded-2xl overflow-hidden border border-rose-200 bg-rose-50/80 shadow-xl flex items-center justify-center h-[450px] p-2">
                 <img
-                  src="/images/custom-craft-cake.jpg"
+                  src="/images/engament.jpg"
                   alt="Crafting Custom Cakes By Megha"
                   className="w-full h-full object-contain object-center transform hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
