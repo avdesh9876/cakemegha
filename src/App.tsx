@@ -25,7 +25,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100 font-sans selection:bg-amber-500 selection:text-neutral-950 antialiased overflow-x-hidden">
+    <div className="min-h-screen bg-[#FFFDF9] text-[#3d1e28] font-sans selection:bg-pink-200 selection:text-rose-900 antialiased overflow-x-hidden">
       {/* Main Header Navbar */}
       <Navbar onOpenOrderModal={handleOpenModal} />
 
