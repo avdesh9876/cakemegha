@@ -75,18 +75,18 @@ export const Gallery: React.FC<GalleryProps> = ({ onOpenOrderModal }) => {
         </div>
 
         {/* Masonry / Grid Container */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
           {filteredPhotos.map((photo, idx) => (
             <div
               key={photo.id}
               onClick={() => setLightboxIndex(idx)}
               className="group relative rounded-2xl bg-white overflow-hidden border border-rose-200 hover:border-pink-300 transition-all duration-500 cursor-pointer shadow-sm hover:shadow-xl hover:shadow-pink-200/30"
             >
-              <div className="aspect-square overflow-hidden bg-rose-50">
+              <div className="h-[160px] sm:h-[180px] md:h-[210px] overflow-hidden bg-rose-50/80 flex items-center justify-center p-2">
                 <img
                   src={photo.image}
                   alt={photo.title}
-                  className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
+                  className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                   referrerPolicy="no-referrer"
                   loading="lazy"
                 />

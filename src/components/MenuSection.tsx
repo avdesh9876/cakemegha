@@ -127,75 +127,75 @@ export const MenuSection: React.FC<MenuProps> = ({ onOpenOrderModal }) => {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
             {filteredItems.map((item) => {
               const currentPrice = selectedWeight === '500g' ? item.price500g : item.price1kg;
 
               return (
                 <div
                   key={item.id}
-                  className="group rounded-2xl bg-white border border-rose-200 overflow-hidden hover:border-pink-300 transition-all duration-500 hover:shadow-xl hover:shadow-pink-200/30 flex flex-col justify-between shadow-sm"
+                  className="group rounded-2xl bg-white border border-rose-200 overflow-hidden hover:border-pink-300 transition-all duration-500 hover:shadow-xl hover:shadow-pink-200/30 flex flex-col justify-between shadow-sm h-full"
                 >
                   {/* Large Cake Image */}
-                  <div className="relative h-52 overflow-hidden bg-rose-50">
+                  <div className="relative h-[160px] sm:h-[180px] md:h-[210px] overflow-hidden bg-rose-50/80 flex items-center justify-center p-2">
                     <img
                       src={item.image}
                       alt={item.name}
-                      className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
+                      className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                       referrerPolicy="no-referrer"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
 
                     {/* Eggless Badge */}
-                    <div className="absolute top-3 left-3 px-2 py-0.5 rounded-md bg-white/90 border border-emerald-500 text-[10px] text-emerald-800 font-bold flex items-center gap-1 backdrop-blur-sm shadow-sm">
+                    <div className="absolute top-2 left-2 z-10 px-1.5 py-0.5 rounded bg-white/90 border border-emerald-500 text-[9px] sm:text-[10px] text-emerald-800 font-bold flex items-center gap-1 backdrop-blur-sm shadow-sm">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse" />
                       <span>100% Eggless</span>
                     </div>
 
                     {/* Popular / Tags */}
                     {item.popular && (
-                      <div className="absolute top-3 right-3 px-2 py-0.5 rounded-md bg-gradient-to-r from-rose-500 to-pink-500 text-white text-[10px] font-extrabold uppercase tracking-widest shadow-md">
+                      <div className="absolute top-2 right-2 z-10 px-1.5 py-0.5 rounded bg-gradient-to-r from-rose-500 to-pink-500 text-white text-[9px] sm:text-[10px] font-extrabold uppercase tracking-widest shadow-md">
                         Popular
                       </div>
                     )}
                   </div>
 
                   {/* Cake Details */}
-                  <div className="p-5 flex-1 flex flex-col justify-between">
+                  <div className="p-3 sm:p-5 flex-1 flex flex-col justify-between">
                     <div>
-                      <h3 className="font-serif text-lg font-bold text-[#3d1e28] group-hover:text-rose-700 transition-colors mb-1.5">
+                      <h3 className="font-serif text-sm sm:text-base md:text-lg font-bold text-[#3d1e28] group-hover:text-rose-700 transition-colors mb-1 line-clamp-1 sm:line-clamp-2">
                         {item.name}
                       </h3>
 
-                      <p className="text-xs text-[#5c3542] leading-relaxed mb-4 line-clamp-2">
+                      <p className="text-[11px] sm:text-xs text-[#5c3542] leading-tight sm:leading-relaxed mb-3 line-clamp-2">
                         {item.description}
                       </p>
                     </div>
 
                     {/* Price Breakdown & WhatsApp CTA */}
-                    <div className="pt-3 border-t border-rose-100">
-                      <div className="flex items-baseline justify-between mb-3">
+                    <div className="pt-2 sm:pt-3 border-t border-rose-100">
+                      <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2 sm:mb-3 gap-1">
                         <div>
-                          <span className="text-[11px] text-[#7a4c5a] font-bold">Price ({selectedWeight}):</span>
-                          <div className="text-lg font-serif font-extrabold text-rose-800">
+                          <span className="text-[10px] sm:text-[11px] text-[#7a4c5a] font-bold">Price ({selectedWeight}):</span>
+                          <div className="text-sm sm:text-lg font-serif font-extrabold text-rose-800">
                             ₹{currentPrice}
                           </div>
                         </div>
 
                         {/* Dual Price Hint */}
-                        <div className="text-right text-[11px] text-pink-700 font-mono font-semibold">
+                        <div className="text-[9px] sm:text-[11px] text-pink-700 font-mono font-semibold flex sm:block gap-2">
                           <span>500g: ₹{item.price500g}</span>
-                          <span className="block">1kg: ₹{item.price1kg}</span>
+                          <span>1kg: ₹{item.price1kg}</span>
                         </div>
                       </div>
 
                       <button
                         onClick={() => onOpenOrderModal(`${item.name} (${selectedWeight} - ₹${currentPrice})`)}
-                        className="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider transition-all duration-300 shadow-md shadow-emerald-600/20 active:scale-95 flex items-center justify-center gap-2"
+                        className="w-full py-2 sm:py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 shadow-md shadow-emerald-600/20 active:scale-95 flex items-center justify-center gap-1 sm:gap-2"
                       >
-                        <MessageCircle className="w-3.5 h-3.5 fill-white text-emerald-600" />
-                        <span>Order on WhatsApp</span>
+                        <MessageCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 fill-white text-emerald-600 shrink-0" />
+                        <span className="truncate">Order on WhatsApp</span>
                       </button>
                     </div>
                   </div>

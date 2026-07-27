@@ -30,14 +30,14 @@ export const About: React.FC = () => {
               {/* Rose Gold Border Frame Accent */}
               <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-pink-300 via-rose-200 to-amber-200 blur-sm" />
               
-              <div className="relative rounded-2xl overflow-hidden border border-rose-200 bg-white shadow-xl">
+              <div className="relative rounded-2xl overflow-hidden border border-rose-200 bg-rose-50/80 shadow-xl flex items-center justify-center h-[450px] p-2">
                 <img
-                  src="/images/engament.jpg"
+                  src="/images/custom-craft-cake.jpg"
                   alt="Crafting Custom Cakes By Megha"
-                  className="w-full h-[450px] object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-contain object-center transform hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#3d1e28]/70 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#3d1e28]/50 via-transparent to-transparent pointer-events-none" />
                 
                 {/* Floating Artisan Badge */}
                 <div className="absolute bottom-6 left-6 right-6 p-3 rounded-xl bg-white/95 border border-pink-200/80 backdrop-blur-md flex items-center gap-3 shadow-lg">

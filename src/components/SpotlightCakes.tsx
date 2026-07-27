@@ -32,67 +32,67 @@ export const SpotlightCakes: React.FC<SpotlightProps> = ({ onOpenOrderModal }) =
         </div>
 
         {/* Spotlight Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3 md:gap-4 lg:gap-6">
           {FEATURED_CAKES.map((cake) => (
             <div
               key={cake.id}
-              className="group relative rounded-2xl bg-white border border-rose-200 overflow-hidden hover:border-pink-300 transition-all duration-500 hover:shadow-xl hover:shadow-pink-200/30 flex flex-col justify-between shadow-sm"
+              className="group relative rounded-2xl bg-white border border-rose-200 overflow-hidden hover:border-pink-300 transition-all duration-500 hover:shadow-xl hover:shadow-pink-200/30 flex flex-col justify-between shadow-sm h-full"
             >
               {/* Image & Badges Container */}
-              <div className="relative h-64 overflow-hidden bg-rose-50">
+              <div className="relative h-[160px] sm:h-[175px] md:h-[195px] lg:h-[210px] overflow-hidden bg-rose-50/80 flex items-center justify-center p-2">
                 <img
                   src={cake.image}
                   alt={cake.name}
-                  className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
+                  className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                   referrerPolicy="no-referrer"
                 />
                 
                 {/* Image Soft Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
 
                 {/* Premium Ribbon Badge */}
                 {cake.ribbonText && (
-                  <div className="absolute top-4 left-4">
-                    <span className="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white text-[11px] font-extrabold uppercase tracking-widest shadow-md">
+                  <div className="absolute top-2 left-2 z-10">
+                    <span className="inline-block px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white text-[9px] sm:text-[10px] lg:text-[11px] font-extrabold uppercase tracking-widest shadow-md">
                       {cake.ribbonText}
                     </span>
                   </div>
                 )}
 
                 {/* Rating Badge */}
-                <div className="absolute top-4 right-4 px-2.5 py-1 rounded-full bg-white/95 border border-pink-200 backdrop-blur-md flex items-center gap-1 text-xs text-[#3d1e28] font-bold shadow-sm">
-                  <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                <div className="absolute top-2 right-2 z-10 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-full bg-white/95 border border-pink-200 backdrop-blur-md flex items-center gap-1 text-[10px] sm:text-xs text-[#3d1e28] font-bold shadow-sm">
+                  <Star className="w-3 h-3 sm:w-3.5 sm:h-3.5 fill-amber-400 text-amber-400" />
                   <span>{cake.rating.toFixed(1)}</span>
                 </div>
               </div>
 
               {/* Card Body */}
-              <div className="p-6 flex-1 flex flex-col justify-between">
+              <div className="p-2.5 sm:p-4 lg:p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="font-serif text-xl font-bold text-[#3d1e28] group-hover:text-rose-700 transition-colors mb-2">
+                  <h3 className="font-serif text-sm sm:text-base lg:text-lg font-bold text-[#3d1e28] group-hover:text-rose-700 transition-colors mb-1 line-clamp-1 sm:line-clamp-2">
                     {cake.name}
                   </h3>
 
-                  <p className="text-xs text-[#5c3542] leading-relaxed mb-6 line-clamp-3">
+                  <p className="text-[11px] sm:text-xs text-[#5c3542] leading-tight sm:leading-relaxed mb-3 line-clamp-2">
                     {cake.description}
                   </p>
                 </div>
 
                 {/* Footer: Price & CTA */}
-                <div className="pt-4 border-t border-rose-100 flex items-center justify-between">
+                <div className="pt-2 border-t border-rose-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-1.5 sm:gap-2">
                   <div>
-                    <span className="block text-[10px] text-[#7a4c5a] uppercase tracking-widest font-bold">Starting Price</span>
-                    <span className="font-serif text-xl font-extrabold text-rose-800">
-                      ₹{cake.startingPrice} <span className="text-xs font-sans text-[#7a4c5a] font-normal">/ 500g</span>
+                    <span className="block text-[8px] sm:text-[9px] lg:text-[10px] text-[#7a4c5a] uppercase tracking-widest font-bold">Starting Price</span>
+                    <span className="font-serif text-sm sm:text-base lg:text-lg font-extrabold text-rose-800">
+                      ₹{cake.startingPrice} <span className="text-[9px] sm:text-[10px] font-sans text-[#7a4c5a] font-normal">/ 500g</span>
                     </span>
                   </div>
 
                   <button
                     onClick={() => onOpenOrderModal(cake.name)}
-                    className="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider shadow-md shadow-emerald-600/20 transition-all duration-300 active:scale-95 flex items-center gap-1.5"
+                    className="w-full sm:w-auto px-2 sm:px-3 lg:px-4 py-1.5 sm:py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider shadow-md shadow-emerald-600/20 transition-all duration-300 active:scale-95 flex items-center justify-center gap-1 shrink-0"
                   >
-                    <MessageCircle className="w-3.5 h-3.5 fill-white text-emerald-600" />
-                    <span>Order Now</span>
+                    <MessageCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 fill-white text-emerald-600 shrink-0" />
+                    <span className="truncate">Order Now</span>
                   </button>
                 </div>
               </div>
