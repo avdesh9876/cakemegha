@@ -11,7 +11,7 @@ export const BUSINESS_INFO = {
   phone1Raw: "918793368616",
   phone2Raw: "918975269886",
   whatsappNumber: "918793368616",
-  instagram: "instagram: "https://www.instagram.com/cakestory_by_megha/",
+  instagram: "https://www.instagram.com/cakestory_by_megha/",
   instagramHandle: "@cakestory_by_megha",
   address: "A607 polite panorama,Gaikwad Nagar, Dighi, Pune, Maharashtra 411015",
   mapsUrl: "https://maps.app.goo.gl/qgVPcYzLcn6vTF1u6",
