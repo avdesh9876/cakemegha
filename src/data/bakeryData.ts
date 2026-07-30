@@ -11,11 +11,12 @@ export const BUSINESS_INFO = {
   phone1Raw: "918793368616",
   phone2Raw: "918975269886",
   whatsappNumber: "918793368616",
-  instagram: "https://www.instagram.com/cakestory_by_megha?igsh=YWo5aTl6NzlxanRu",
+  instagram: "instagram: "https://www.instagram.com/cakestory_by_megha/",
   instagramHandle: "@cakestory_by_megha",
-  address: "A607, Gaikwad Nagar, Dighi, Pune, Maharashtra 411015",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=A607%2C+Gaikwad+Nagar%2C+Dighi%2C+Pune%2C+Maharashtra+411015",
-  googleMapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.898322619741!2d73.876214!3d18.623548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c72b210206cb%3A0x2bd032cf0bcf003c!2sDighi%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+  address: "A607 polite panorama,Gaikwad Nagar, Dighi, Pune, Maharashtra 411015",
+  mapsUrl: "https://maps.app.goo.gl/qgVPcYzLcn6vTF1u6",
+
+  googleMapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.951928391176!2d73.87542327496554!3d18.621231832491976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c7062d96386f%3A0x29c3bbc00f717685!2sPolite%20Panorama%20Co-Op%20Housing%20Society%20Ltd%2C%20Dighi%2C%20Pune!5e0!3m2!1sen!2sin!4v1785396343890!5m2!1sen!2sin",
   workingHours: "10:00 AM - 10:00 PM (Open All Days)",
 };
 
